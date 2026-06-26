@@ -93,6 +93,15 @@ Reverses the digits of the entered number.
 
 project video Link : 
 
+### 🖊️ CodePen
+01 Even odd              :-  https://codepen.io/tirthsalot/pen/vEgZoNQ
+
+02 Prime number         :-  https://codepen.io/tirthsalot/pen/jEywgWW
+
+03 Find largest number  :-  https://codepen.io/tirthsalot/pen/OPWgKMK
+
+04 Reverse number       :-  https://codepen.io/tirthsalot/pen/MYJoNyJ
+
 ## 📂 Repository Structure
 
 ```
